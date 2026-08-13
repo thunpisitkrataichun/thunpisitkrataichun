@@ -1,12 +1,12 @@
 ## Hi there 👋 I'm Ohm (Thunpisit Krataichun)
 
-Final-year Mathematics and Computer science student at **KMUTNB**, currently on a co-op placement at **Fujitsu (Thailand)** in the Business Solution / Data Analytics team.
+Final-year Mathematics and Computer Science student at **KMUTNB**, currently on a co-op placement at **Fujitsu (Thailand)** in the Business Solution / Data Analytics team.
 
-I build **AI applications end-to-end** — from data pipeline and model, to API, to the demo dashboards that support presales.
+I build **AI proof-of-concepts end-to-end** — from data pipeline and model, to API, to the working demo that convinces a client to fund the next phase.
 
 - 🔭 Currently working on: Thai-language LLM voice agents (STT → LLM → TTS), predictive maintenance dashboards, and computer-vision defect inspection
 - 🌱 Currently learning: real-time systems with WebSocket, Supabase + API design, and deeper software architecture
-- 💬 Ask me about: dataset preparation, Software development life cycle.
+- 💬 Ask me about: dataset preparation, the software development life cycle
 - ⚡ Fun fact: I also build Minecraft datapacks/mods — state machines in `.mcfunction` taught me more about debugging than any tutorial
 
 ---
@@ -27,7 +27,7 @@ I build **AI applications end-to-end** — from data pipeline and model, to API,
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=flat)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
-![YOLO](https://img.shields.io/badge/YOLOv11-00FFFF?style=flat&logo=yolo&logoColor=black)
+![YOLO](https://img.shields.io/badge/YOLOv11-00FFFF?style=flat)
 
 **LLM / GenAI**
 
@@ -51,6 +51,7 @@ Tool-calling agents · prompt architecture · embeddings (bge-m3) · multi-provi
 
 **Data & BI**
 
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat&logo=snowflake&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
 
 Data quality frameworks (Completeness · Validity · Uniqueness · Consistency) · DAX · data lineage & governance
@@ -62,18 +63,19 @@ Data quality frameworks (Completeness · Validity · Uniqueness · Consistency) 
 
 ---
 
-### 📌 Selected Work
+### 📌 Selected Proof-of-Concepts
+
+Client-facing PoCs built during my co-op — each one shipped as a working system to validate feasibility before full investment.
 
 | Project | What it is | Stack |
 |---|---|---|
 | **Thai Voice AI Agent** | Outbound conversational voice bot in Thai — full STT → LLM → TTS pipeline with tool calling, confirm-before-action flow, and provider fallback. Extended with a RAG layer for scenario grounding. | Typhoon LLM, Whisper, Google TTS, FastAPI, pgvector |
 | **Predictive Maintenance Dashboard** | Offline-capable SPA for factory sensor data: ingestion pipeline, RUL prediction, data quality scoring, and an overview dashboard. | React, Vite, TypeScript, XGBoost |
 | **CV Defect Inspection** | Vision system for detecting surface chipping defects on manufactured parts — dataset design through model selection. | Python, OpenCV, YOLO |
+| **Data Quality Awareness Dashboard** | Built to show a manufacturing client's team what poor data quality actually costs them. Rule-based validation over their own operational data, scored on completeness, validity, uniqueness, and consistency, then surfaced as a dashboard that traces each failing record back to its source. | Snowflake SQL, Power BI, DAX |
 
 ---
 
 ### 📫 How to reach me
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:thunpisitkrataichan@gmail.com)
-
----
