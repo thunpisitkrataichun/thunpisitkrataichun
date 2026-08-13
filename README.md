@@ -1,12 +1,12 @@
 ## Hi there 👋 I'm Ohm (Thunpisit Krataichun)
 
-Final-year Mathematics computer science student at **KMUTNB**, currently on a co-op placement at **Fujitsu (Thailand)** in the Business Solution / Data Analytics team.
+Final-year Mathematics and Computer science student at **KMUTNB**, currently on a co-op placement at **Fujitsu (Thailand)** in the Business Solution / Data Analytics team.
 
-I build **AI applications end-to-end** — from data pipeline and model, to API, to the dashboard demo that increase sale.
+I build **AI applications end-to-end** — from data pipeline and model, to API, to the demo dashboards that support presales.
 
 - 🔭 Currently working on: Thai-language LLM voice agents (STT → LLM → TTS), predictive maintenance dashboards, and computer-vision defect inspection
 - 🌱 Currently learning: real-time systems with WebSocket, Supabase + API design, and deeper software architecture
-- 💬 Ask me about: preparation dataset, 
+- 💬 Ask me about: dataset preparation, Software development life cycle.
 - ⚡ Fun fact: I also build Minecraft datapacks/mods — state machines in `.mcfunction` taught me more about debugging than any tutorial
 
 ---
@@ -68,9 +68,7 @@ Data quality frameworks (Completeness · Validity · Uniqueness · Consistency) 
 |---|---|---|
 | **Thai Voice AI Agent** | Outbound conversational voice bot in Thai — full STT → LLM → TTS pipeline with tool calling, confirm-before-action flow, and provider fallback. Extended with a RAG layer for scenario grounding. | Typhoon LLM, Whisper, Google TTS, FastAPI, pgvector |
 | **Predictive Maintenance Dashboard** | Offline-capable SPA for factory sensor data: ingestion pipeline, RUL prediction, data quality scoring, and an overview dashboard. | React, Vite, TypeScript, XGBoost |
-| **Data Quality Dashboards** | Automated DQ validation over large datasets with rule-based checks and executive-facing KPI reporting. | Snowflake SQL, Power BI, DAX |
 | **CV Defect Inspection** | Vision system for detecting surface chipping defects on manufactured parts — dataset design through model selection. | Python, OpenCV, YOLO |
-| **Minecraft Origins Datapacks** | Custom ability systems built as state machines: raycast targeting, per-entity timers, cooldown UIs. | mcfunction, JSON, Lua |
 
 ---
 
